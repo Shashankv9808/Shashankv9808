@@ -8,7 +8,6 @@
 </p>
 
 <p>
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="300" align="right" style="border-radius: 50%;" />
 
   - 🤖 Leading <strong>Agentic AI</strong> &amp; multi-agent automation workflows (GitHub Copilot, LLM orchestration, prompt engineering, Azure AI Foundry)
   - 🛠️ Modernizing enterprise <strong>.NET</strong> systems (.NET 8 / .NET Core, .NET Framework 4.8, gRPC, Protobuf, TLS &amp; Identity security)
