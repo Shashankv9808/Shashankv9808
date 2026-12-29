@@ -1,4 +1,3 @@
-[![Visits Badge](https://komarev.com/ghpvc/?username=Shashankv9808&label=Profile%20views&color=red&style=for-the-badge)](https://shashankv-dev.vercel.app/)
 
 ### Hi 👋, I'm 🚀 Shashank V
 
