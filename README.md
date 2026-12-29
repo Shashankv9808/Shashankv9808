@@ -3,6 +3,7 @@
 ### Hi 👋, I'm 🚀 Shashank V
 
 <h1>About Me 👨🏻‍💻</h1>
+<img src="./assets/divider.gif"><br>
 <p align="left">
   A Senior Software Engineer at <strong>Ascendion</strong> (formerly Associate Software Engineer at <strong>Oracle</strong>) with <strong>4+ years</strong> of experience designing, modernising, and scaling enterprise <strong>C#</strong> and <strong>.NET</strong> systems, while leading <strong>Agentic AI</strong> workflows and developer productivity initiatives. Passionate about gRPC &amp; modern service architectures, security/identity hardening, and high-reliability engineering.
 </p>
