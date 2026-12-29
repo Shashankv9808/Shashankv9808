@@ -1,4 +1,4 @@
-[![Visits Badge](https://komarev.com/ghpvc/?username=aayushbharti&label=Profile%20views&color=red&style=for-the-badge)](https://shashankv-dev.vercel.app/)
+[![Visits Badge](https://komarev.com/ghpvc/?username=Shashankv9808&label=Profile%20views&color=red&style=for-the-badge)](https://shashankv-dev.vercel.app/)
 [![wakatime](https://wakatime.com/badge/user/8821fc28-7662-4c43-9766-efd845f8957f.svg?style=for-the-badge)](https://shashankv-dev.vercel.app/)
 
 ### Hi 👋, I'm 🚀 Shashank V
