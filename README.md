@@ -1,17 +1,20 @@
+[![Visits Badge](https://komarev.com/ghpvc/?username=aayushbharti&label=Profile%20views&color=red&style=for-the-badge)](https://shashankv-dev.vercel.app/)
+[![wakatime](https://wakatime.com/badge/user/8821fc28-7662-4c43-9766-efd845f8957f.svg?style=for-the-badge)](https://shashankv-dev.vercel.app/)
+
 ### Hi 👋, I'm 🚀 Shashank V
 
 <h1>About Me 👨🏻‍💻</h1>
 <p align="left">
-  A Senior Software Engineer at <strong>Ascendion</strong> (formerly Associate Software Engineer at <strong>Oracle</strong>) with <strong>4+ years</strong> of experience designing, modernizing, and scaling enterprise <strong>C#</strong> and <strong>.NET</strong> systems, while leading <strong>Agentic AI</strong> workflows and developer productivity initiatives. Passionate about gRPC &amp; modern service architectures, security/identity hardening, and high-reliability engineering.
+  A Senior Software Engineer at <strong>Ascendion</strong> (formerly Associate Software Engineer at <strong>Oracle</strong>) with <strong>4+ years</strong> of experience designing, modernising, and scaling enterprise <strong>C#</strong> and <strong>.NET</strong> systems, while leading <strong>Agentic AI</strong> workflows and developer productivity initiatives. Passionate about gRPC &amp; modern service architectures, security/identity hardening, and high-reliability engineering.
 </p>
 
 <p>
   <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="300" align="right" style="border-radius: 50%;" />
 
   - 🤖 Leading <strong>Agentic AI</strong> &amp; multi-agent automation workflows (GitHub Copilot, LLM orchestration, prompt engineering, Azure AI Foundry)
-  - 🛠️ Modernizing enterprise <strong>.NET</strong> systems (.NET 8 / .NET Core, .NET Framework 4.8, gRPC, Protobuf, TLS &amp; identity security)
+  - 🛠️ Modernizing enterprise <strong>.NET</strong> systems (.NET 8 / .NET Core, .NET Framework 4.8, gRPC, Protobuf, TLS &amp; Identity security)
   - 🎯 Life Hack: "Explore 🔥 and Explode 💣 with knowledge"
-  - 🤝 Open to collaborating on <strong>.NET architecture, gRPC/API modernization, and Agentic AI tooling</strong>
+  - 🤝 Open to collaborating on <strong>.NET architecture, gRPC/API modernisation, and Agentic AI tooling</strong>
   - 💬 Ask me about <strong>C#, .NET 8 / .NET Core, gRPC, REST APIs, SQL Server, and Agentic Workflows</strong>
   - 🔭 Currently exploring &amp; building: <strong><a href="https://github.com/Shashankv9808/React_JS_Projects">React JS</a></strong> &amp; AI-assisted engineering workflows
 </p>
