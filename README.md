@@ -21,8 +21,8 @@
 
 <br />
 
-<h1>Tech Stack 🔥</h1>
-
+<b>Tech Stack 🔥</b>
+<img src="./assets/divider.gif"><br>
 <h3 align="left">Languages &amp; Core:</h3>
 <p align="left">
   <img alt="C#" width="26px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
@@ -60,7 +60,8 @@
 
 <br />
 
-<h1>GitHub Stats 📊</h1>
+<b>GitHub Stats 📊</b>
+<img src="./assets/divider.gif"><br>
 <div>
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shashankv9808&layout=compact&theme=radical&border_radius=25" alt="Top Languages" />
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=shashankv9808&show_icons=true&locale=en&theme=radical&border_radius=25" alt="GitHub Stats" />
@@ -69,13 +70,15 @@
 <br />
 <br />
 
-<h1>GitHub Contributions 📈</h1>
+<b>GitHub Contributions 📈</b>
+<img src="./assets/divider.gif"><br>
 <img align="center" src="https://ghchart.rshah.org/fe428e/shashankv9808" alt="GitHub Contributions" />
 
 <br />
 <br />
 
-<h1>Connect with me on 👇</h1>
+<b>Connect with me on 👇</b>
+<img src="./assets/divider.gif"><br>
 <a href="https://www.linkedin.com/in/shashankvmurthy/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -89,7 +92,8 @@
 <br />
 <br />
 
-<h1>General Stats 📊</h1>
+<b>General Stats 📊</b>
+<img src="./assets/divider.gif"><br>
 <div align="left">
   <img src="https://komarev.com/ghpvc/?username=shashankv9808&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <br />
